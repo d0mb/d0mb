@@ -48,7 +48,7 @@ The source code of these projects is private. The CLG and AutoGo links lead to s
 ## Contact
 
 - Email: helderd@gmail.com
-- LinkedIn: https://www.linkedin.com/in/helder-dombroski-1b61a237/
+- LinkedIn: https://www.linkedin.com/in/helder-dombroski/
 
 ---
 
@@ -100,4 +100,4 @@ O código-fonte desses projetos é privado. Os links do CLG e do AutoGo levam a 
 ### Contato
 
 - E-mail: helderd@gmail.com
-- LinkedIn: https://www.linkedin.com/in/helder-dombroski-1b61a237/
+- LinkedIn: https://www.linkedin.com/in/helder-dombroski/
