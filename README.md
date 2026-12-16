@@ -8,7 +8,7 @@ Based in Indaiatuba, SP, Brazil. Open to remote roles.
 
 ## What I have built
 
-### CLG — AI agent for agribusiness market intelligence
+### [CLG — AI agent for agribusiness market intelligence](https://github.com/d0mb/clg-showcase)
 
 Lead developer, AI and back end, at Ciclo Lógico since January 2026. I was hired to plan and build the product; the idea belongs to the company's partners and all the development is mine.
 
@@ -33,7 +33,7 @@ A separate project from the AutoGo platform, in production and in daily use at a
 - Voice messages are transcribed with faster-whisper.
 - Python, FastAPI, Gemini API, PostgreSQL and Supabase, browser automation with Playwright, Docker.
 
-The source code of these projects is private. The AutoGo link leads to a showcase with the architecture, the technical decisions and how the product is tested and deployed.
+The source code of these projects is private. The CLG and AutoGo links lead to showcases with the architecture, the technical decisions and how the product is tested and deployed.
 
 ## Technologies backed by these projects
 
@@ -60,7 +60,7 @@ Moro em Indaiatuba, SP, Brasil. Disponível para vagas remotas.
 
 ### O que construí
 
-**CLG — agente de IA para inteligência de mercado no agronegócio**
+**[CLG — agente de IA para inteligência de mercado no agronegócio](https://github.com/d0mb/clg-showcase)**
 
 Desenvolvedor líder, IA e back-end, na Ciclo Lógico desde janeiro de 2026. Fui contratado para planejar e desenvolver o produto; a ideia é dos sócios da empresa e o desenvolvimento é todo meu.
 
@@ -85,7 +85,7 @@ Projeto separado da plataforma AutoGo, em produção e em uso diário em concess
 - Mensagens de áudio são transcritas com faster-whisper.
 - Python, FastAPI, API do Gemini, PostgreSQL e Supabase, automação de navegador com Playwright, Docker.
 
-O código-fonte desses projetos é privado. O link do AutoGo leva a uma vitrine com a arquitetura, as decisões técnicas e a forma como o produto é testado e implantado.
+O código-fonte desses projetos é privado. Os links do CLG e do AutoGo levam a vitrines com a arquitetura, as decisões técnicas e a forma como o produto é testado e implantado.
 
 ### Tecnologias comprovadas nesses projetos
 
